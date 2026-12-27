@@ -31,8 +31,6 @@ Flights LY
 Total scheduled flights in the same period last year
 YoY Growth
 Change from last year ÷ last year's flights
-Page
-Contents
 Overview
 KPI cards, cancellations and cancellation rate byairline, Year slicer
 Trends
@@ -59,4 +57,4 @@ Quarter totals across all years include that extra January in Q1.
 The airline data has no sales, cost or profit fields, so flight performance measureswere used as KPIs.
 The phone sales sheets in the same file were not part of this airline analysis.
 The dashboard shows that flight volume rose in 2010, while delays remained common.Targeting high-delay days and high-cancellation airlines offers a clear starting point forimprovement.
-Page 3 of 3
+
